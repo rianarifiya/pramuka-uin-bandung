@@ -1,0 +1,28 @@
+/* Contact Page Styles */
+
+.contact-main {
+    background-color: var(--white);
+    min-height: calc(100vh - var(--nav-height));
+    padding: 60px 0;
+}
+
+.contact-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.contact-title {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 40px;
+    color: var(--primary-blue);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.contact-content {
+    text-align: center;
+    padding: 40px;
+}
+

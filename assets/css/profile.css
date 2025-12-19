@@ -1,0 +1,203 @@
+/* Profile Page Styles - Pixel Perfect from Figma */
+
+.profile-main {
+    background: var(--gradient-profile);
+    min-height: calc(100vh - var(--nav-height));
+    padding: 0;
+}
+
+.profile-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 115px;
+}
+
+/* Profile Header */
+.profile-header {
+    margin-bottom: 0;
+    padding-top: 171px;
+}
+
+.profile-title {
+    font-family: var(--font-montserrat);
+    font-weight: 800;
+    font-size: 64px;
+    line-height: 1.219;
+    color: var(--blue-light-text);
+    margin: 0;
+}
+
+/* Profile Content */
+.profile-content {
+    margin-bottom: 80px;
+    padding-top: 0;
+}
+
+.profile-info-section {
+    display: grid;
+    grid-template-columns: 387px 647px;
+    gap: 53px;
+    margin-bottom: 97px;
+}
+
+.profile-avatar {
+    width: 387px;
+    height: 316px;
+    border: 1px solid var(--white);
+    border-radius: 40px;
+    overflow: hidden;
+    background-color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-details {
+    background-color: transparent;
+    border: 1px solid var(--white);
+    border-radius: 40px;
+    padding: 52px 0 0 73px;
+}
+
+.profile-section-title {
+    font-family: var(--font-inter);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.21;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+}
+
+.profile-info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.profile-info-item {
+    display: flex;
+    gap: 0;
+    font-family: var(--font-inter);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.21;
+    margin-bottom: 15px;
+}
+
+.info-label {
+    color: var(--text-dark);
+    min-width: 200px;
+}
+
+.info-value {
+    color: var(--white);
+}
+
+/* Activities History Section */
+.activities-history-section {
+    background-color: transparent;
+    border: 1px solid var(--white);
+    border-radius: 40px;
+    padding: 60px 43px;
+    width: 1087px;
+    height: 361px;
+}
+
+.activities-title {
+    font-family: var(--font-inter);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 1.21;
+    color: var(--text-dark);
+    margin-bottom: 28px;
+    margin-left: 43px;
+}
+
+.activities-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.activity-item {
+    display: grid;
+    grid-template-columns: 143px 1fr;
+    gap: 423px;
+    align-items: center;
+    padding: 0;
+    background-color: transparent;
+    border-radius: 0;
+    margin-bottom: 15px;
+}
+
+.activity-date {
+    font-family: var(--font-inter);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.21;
+    color: var(--gray-text);
+}
+
+.activity-status {
+    padding: 0;
+    border-radius: 0;
+    font-family: var(--font-inter);
+    font-weight: 700;
+    background-color: transparent;
+}
+
+.status-registered {
+    color: var(--primary-blue);
+    font-size: 24px;
+    line-height: 1.21;
+}
+
+.status-completed {
+    color: var(--success-green);
+    font-size: 20px;
+    line-height: 1.21;
+}
+
+.status-waiting {
+    color: var(--warning-orange);
+    font-size: 16px;
+    line-height: 1.21;
+}
+
+@media (max-width: 1024px) {
+    .profile-info-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .profile-avatar {
+        width: 100%;
+        max-width: 387px;
+    }
+    
+    .profile-details {
+        padding: 40px;
+    }
+    
+    .profile-container {
+        padding: 0 20px;
+    }
+    
+    .activities-history-section {
+        width: 100%;
+        height: auto;
+        padding-bottom: 40px;
+    }
+    
+    .activity-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+

@@ -1,0 +1,275 @@
+/* Main CSS File - Based on Figma Design Specifications */
+
+/* ===== CSS Variables ===== */
+:root {
+    /* Colors - Exact from Figma */
+    --primary-blue: #0A4174;
+    --dark-blue: #082846;
+    --white: #FFFFFF;
+    --light-gray: #ECEEF2;
+    --black: #000000;
+    --text-dark: #001D39;
+    --light-blue: #2E8CE4;
+    --gray-text: #475569;
+    --success-green: #065F46;
+    --warning-orange: #92400E;
+    --pink-light: #FDF6F6;
+    --blue-light-text: #F6FAFE;
+    --blue-lighter-text: #FBFDFF;
+    --gray-medium: #B7BBBE;
+    --gray-light: #D9D9D9;
+    --dark-blue-alt: #2E6DA8;
+    --blue-border: #2455C0;
+    
+    /* Gradients - Exact from Figma */
+    --gradient-login: linear-gradient(180deg, rgba(37, 37, 37, 1) 0%, rgba(139, 139, 139, 1) 100%);
+    --gradient-home: linear-gradient(180deg, rgba(10, 65, 116, 1) 0%, rgba(236, 238, 242, 1) 100%);
+    --gradient-history: linear-gradient(180deg, rgba(79, 108, 161, 1) 0%, rgba(236, 238, 242, 1) 100%);
+    --gradient-footer: linear-gradient(180deg, rgba(10, 65, 116, 1) 13%, rgba(236, 238, 242, 1) 100%);
+    --gradient-detail: linear-gradient(180deg, rgba(8, 40, 70, 1) 0%, rgba(138, 150, 172, 1) 100%);
+    --gradient-profile: linear-gradient(180deg, rgba(10, 65, 116, 1) 1%, rgba(236, 238, 242, 1) 100%);
+    
+    /* Typography */
+    --font-montserrat: 'Montserrat', sans-serif;
+    --font-dm-sans: 'DM Sans', sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-inter: 'Inter', sans-serif;
+    --font-kulim: 'Kulim Park', sans-serif;
+    
+    /* Spacing */
+    --container-width: 1280px;
+    --nav-height: 118px;
+}
+
+/* ===== Reset & Base Styles ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-dm-sans);
+    color: var(--black);
+    line-height: 1.5;
+}
+
+/* ===== Typography ===== */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+}
+
+/* ===== Layout ===== */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===== Navigation ===== */
+.navbar {
+    background-color: var(--white);
+    height: var(--nav-height);
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 66px;
+}
+
+.navbar-logo {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.navbar-menu {
+    display: flex;
+    list-style: none;
+    gap: 0;
+}
+
+.navbar-menu li {
+    padding: 0;
+}
+
+.navbar-menu a {
+    font-family: var(--font-dm-sans);
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.302;
+    color: var(--primary-blue);
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+}
+
+.navbar-menu a.active {
+    font-weight: 900;
+}
+
+.navbar-menu a:hover {
+    opacity: 0.8;
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-signin {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    padding: 8px 24px;
+    border: 2px solid var(--primary-blue);
+    border-radius: 10px;
+    font-family: var(--font-montserrat);
+    font-weight: 700;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-signin:hover {
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+}
+
+.account-icon {
+    width: 68px;
+    height: 60px;
+    cursor: pointer;
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    padding: 14px 24px;
+    border: none;
+    border-radius: 9px;
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    font-size: 24px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-blue);
+}
+
+/* ===== Footer ===== */
+.footer {
+    background: var(--gradient-footer);
+    padding: 60px 0 40px;
+    margin-top: 100px;
+}
+
+.footer-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.footer-section h3 {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.footer-section p {
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    font-size: 16px;
+    color: #FFFAFA;
+    margin-bottom: 15px;
+}
+
+.footer-logo {
+    width: 73px;
+    height: 73px;
+    margin-bottom: 20px;
+}
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--white);
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.footer-social a {
+    width: 39px;
+    height: 39px;
+    display: block;
+}
+
+.footer-social img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom p {
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    font-size: 24px;
+    color: var(--white);
+}
+
+/* ===== Utility Classes ===== */
+.text-center {
+    text-align: center;
+}
+
+.mt-1 { margin-top: 10px; }
+.mt-2 { margin-top: 20px; }
+.mt-3 { margin-top: 30px; }
+.mb-1 { margin-bottom: 10px; }
+.mb-2 { margin-bottom: 20px; }
+.mb-3 { margin-bottom: 30px; }
+

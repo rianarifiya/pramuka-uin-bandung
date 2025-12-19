@@ -1,0 +1,243 @@
+/* History Page Styles - Pixel Perfect from Figma */
+
+.history-main {
+    background: var(--gradient-history);
+    min-height: calc(100vh - var(--nav-height));
+    padding: 32px 0 0;
+    position: relative;
+}
+
+.history-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 51px;
+}
+
+/* Header Section */
+.history-header {
+    text-align: center;
+    margin-bottom: 0;
+    padding-top: 0;
+}
+
+.history-main-title {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.5;
+    color: var(--primary-blue);
+    margin-bottom: 0;
+    padding-top: 116px;
+    padding-bottom: 0;
+}
+
+.history-subtitle {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.5;
+    color: var(--pink-light);
+    margin: 0;
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+/* Content Section */
+.history-content {
+    margin-bottom: 40px;
+    padding-top: 28px;
+}
+
+.history-text-box {
+    background-color: var(--white);
+    border: 1px solid var(--gray-light);
+    border-radius: 40px;
+    padding: 30px 96px;
+    margin-bottom: 32px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    width: 1132px;
+    height: 415px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.history-text {
+    font-family: var(--font-dm-sans);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.302;
+    color: var(--primary-blue);
+    text-align: justify;
+    margin: 0;
+}
+
+.history-description {
+    margin-bottom: 60px;
+    padding: 0 99px;
+}
+
+.history-description-text {
+    font-family: var(--font-dm-sans);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.302;
+    color: var(--primary-blue);
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.history-summary {
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+}
+
+.history-summary p {
+    font-family: var(--font-dm-sans);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.302;
+    color: var(--primary-blue);
+    text-align: justify;
+    margin: 0;
+}
+
+/* Ambalan dan Racana Section */
+.ambalan-racana-section {
+    background-color: var(--white);
+    border: 1px solid var(--light-gray);
+    border-radius: 40px;
+    padding: 0;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    margin-bottom: 60px;
+    width: 1140px;
+    height: 615px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+}
+
+.ambalan-title {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 1.5;
+    color: var(--primary-blue);
+    text-align: center;
+    margin: 0;
+    padding-top: 62px;
+    padding-bottom: 48px;
+}
+
+.amsal-quote {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 1) 0%, rgba(236, 238, 242, 1) 100%);
+    border-radius: 0;
+    padding: 0;
+    text-align: center;
+    margin: 0;
+    box-shadow: none;
+    height: 187px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.amsal-quote p {
+    font-family: var(--font-dm-sans);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.302;
+    color: var(--primary-blue);
+    margin: 0;
+    padding: 0 167px;
+}
+
+.ambalan-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    padding: 0 324px;
+    margin-top: 48px;
+}
+
+.ambalan-card {
+    text-align: center;
+}
+
+.ambalan-logo {
+    width: 161px;
+    height: 186px;
+    object-fit: contain;
+    margin: 0 auto 14px;
+}
+
+.ambalan-card:first-child .ambalan-logo {
+    width: 161px;
+    height: 186px;
+}
+
+.ambalan-card:last-child .ambalan-logo {
+    width: 159px;
+    height: 183px;
+}
+
+.ambalan-name {
+    font-family: var(--font-poppins);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+.ambalan-description {
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--primary-blue);
+    text-align: justify;
+    width: 276px;
+    margin: 0;
+}
+
+.ambalan-description-pkw {
+    font-family: var(--font-poppins);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--primary-blue);
+    text-align: justify;
+    width: 317px;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    .history-text-box {
+        width: 100%;
+        height: auto;
+        padding: 30px 40px;
+    }
+    
+    .ambalan-racana-section {
+        width: 100%;
+        height: auto;
+        padding-bottom: 40px;
+    }
+    
+    .ambalan-cards {
+        grid-template-columns: 1fr;
+        padding: 0 40px;
+        gap: 40px;
+    }
+    
+    .history-container {
+        padding: 0 20px;
+    }
+    
+    .history-description {
+        padding: 0 20px;
+    }
+}
+

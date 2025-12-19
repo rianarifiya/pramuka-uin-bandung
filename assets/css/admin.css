@@ -1,0 +1,30 @@
+/* Admin Dashboard Styles - Pixel Perfect from Figma */
+
+.admin-main {
+    background-color: var(--white);
+    min-height: calc(100vh - var(--nav-height));
+    padding: 60px 0;
+}
+
+.admin-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.admin-title {
+    font-family: var(--font-montserrat);
+    font-weight: 800;
+    font-size: 48px;
+    color: var(--primary-blue);
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.admin-content {
+    background-color: var(--light-gray);
+    border-radius: 15px;
+    padding: 40px;
+    min-height: 500px;
+}
+
